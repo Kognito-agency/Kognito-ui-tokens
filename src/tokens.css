@@ -1,0 +1,50 @@
+/**
+ * Kognito Design Tokens — Tailwind CSS v4
+ *
+ * Import AFTER `@import "tailwindcss"` in your entry CSS:
+ *
+ *   @import "tailwindcss";
+ *   @import "@kognito/tokens/tokens";
+ *
+ * Or use the full bundle (tokens + base reset):
+ *
+ *   @import "tailwindcss";
+ *   @import "@kognito/tokens";
+ */
+
+@theme {
+
+  /* ── Color: Gray (Charcoal) ──────────────────────────────────────────── */
+  --color-charcoal-950: #121212;
+  --color-charcoal-900: #1a1a19;
+  --color-charcoal-800: #343332;
+  --color-charcoal-700: #4d4d4c;
+  --color-charcoal-600: #676665;
+  --color-charcoal-300: #b3b3b2;
+  --color-charcoal-200: #d1d1d1;
+  --color-charcoal-100: #ededed;
+  --color-charcoal-75:  #f3f3f3;
+  --color-charcoal-50:  #f9f9f9;
+
+  /* ── Color: Primitives ───────────────────────────────────────────────── */
+  --color-k-white: #ffffff;
+  --color-k-black: #000000;
+
+  /* ── Color: Blue (Crayola) — Write section accent ────────────────────── */
+  --color-blue-50:  #e5f2ff;
+  --color-blue-500: #007bff;
+  --color-blue-600: #0063cc;
+  --color-blue-800: #003166;
+
+  /* ── Typography ──────────────────────────────────────────────────────── */
+  --font-sans-jp:  "IBM Plex Sans JP", sans-serif;
+  --font-sans:     "IBM Plex Sans", sans-serif;
+  --font-archivo:  "Archivo", sans-serif;
+
+  /* ── Spacing: Layout Structure ───────────────────────────────────────── */
+  --spacing-icon-nav:    68px;   /* left icon navigation rail */
+  --spacing-side-menu:   240px;  /* collapsible side menu panel */
+  --spacing-header:      46px;   /* top tab bar / header */
+  --spacing-breadcrumb:  40px;   /* breadcrumb row height */
+
+}

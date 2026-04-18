@@ -1,0 +1,18 @@
+/**
+ * @kognito/tokens — Full bundle
+ *
+ * Tokens (colors, typography, spacing) + Kognito base reset.
+ *
+ * Usage in your entry CSS:
+ *
+ *   @import "tailwindcss";
+ *   @import "@kognito/tokens";
+ *
+ * For tokens only (no base reset):
+ *
+ *   @import "tailwindcss";
+ *   @import "@kognito/tokens/tokens";
+ */
+
+@import "./tokens.css";
+@import "./base.css";
